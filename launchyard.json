@@ -1,0 +1,83 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Arctic Folio",
+    "slug": "arctic-folio",
+    "genre": "workflow",
+    "seed": 577904246,
+    "os_target": "windows",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "inventory_log",
+        "name": "Inventory Log",
+        "desc": "Local item quantity and location catalog"
+      },
+      "query": {
+        "slot": "query",
+        "id": "fuzzy_search",
+        "name": "Substring Search",
+        "desc": "Case-insensitive keyword lookup"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "tsv_store",
+        "name": "Tab-Separated Store",
+        "desc": "Compact spreadsheet-friendly local file",
+        "extra": {
+          "file": "items.tsv"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "serif",
+        "name": "Editorial",
+        "desc": "Book-like serif type and calm spacing",
+        "extra": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "pad": "18px",
+          "radius": "8px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "forest_calm",
+        "name": "Forest Calm",
+        "desc": "Mint on deep forest green",
+        "extra": {
+          "accent": "#34D399",
+          "bg": "#052E22",
+          "danger": "#FB7185",
+          "text": "#D1FAE5"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -12,
+      "list_limit": 41,
+      "tag_max": 18,
+      "title_max": 101,
+      "tone_shift": -1
+    },
+    "description": "Arctic Folio is a workflow helper built in Rust that keeps a list of Inventory Log in a Tab-Separated Store file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "6218ef22c269e3729492021ae64f235c2801fabc4b1d88cc71d745f8ac38b062",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "arctic_folio/__init__.py",
+    "arctic_folio/__main__.py",
+    "arctic_folio/store.py",
+    "arctic_folio/ui.py",
+    "tests/test_store.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}

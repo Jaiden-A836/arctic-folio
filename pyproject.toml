@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arctic-folio"
+version = "0.1.0"
+description = "Arctic Folio is a workflow helper built in Rust that keeps a list of Inventory Log in a Tab-Separated Store file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+arctic-folio = "arctic_folio.__main__:main"
+
+[tool.setuptools]
+packages = ["arctic_folio"]
